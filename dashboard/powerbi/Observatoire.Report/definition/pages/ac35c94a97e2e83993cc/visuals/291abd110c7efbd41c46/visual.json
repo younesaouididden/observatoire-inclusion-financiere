@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "291abd110c7efbd41c46",
+  "position": {
+    "x": 20,
+    "y": 672,
+    "z": 3000,
+    "width": 1240,
+    "height": 46,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Typologie : k-means sur 73 provinces (2024), puis Aousserd et Moulay Yacoub rattachées. Comptes : résidents. Médiouna et Moulay Yacoub sont périurbaines (guichets de Casablanca et Fès) ; sans elles : 20 provinces, 7,2 M d'hab.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "8pt",
+                      "color": "#666666"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sources : Bank Al-Maghrib ; HCP, RGPH 2024 ; Banque mondiale, Global Findex 2025 ; data.gov.ma (ODbL) ; contours © contributeurs OpenStreetMap. Calculs de l'auteur. Indicateurs publiés sous ODbL.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "8pt",
+                      "color": "#9c9c9c"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

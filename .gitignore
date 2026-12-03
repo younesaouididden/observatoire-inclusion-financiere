@@ -1,0 +1,21 @@
+# Raw files are never published (BAM Charte, World Bank terms): the pipeline re-downloads them.
+raw/*
+!raw/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Pipeline outputs: rebuilt by run_pipeline.py; locality-level BAM tables must not be published
+data/interim/
+data/processed/*
+!data/processed/.gitkeep
+data/*.duckdb
+data/*.duckdb.wal
+.pytest_cache/
+
+# Intermediate HTML of the PDF deliverables (rebuilt by resultats/build_pdf.py)
+resultats/**/*.html
+
+# Power BI Desktop local files: cache.abf holds a copy of the loaded data, the rest is per-user settings
+dashboard/powerbi/**/.pbi/

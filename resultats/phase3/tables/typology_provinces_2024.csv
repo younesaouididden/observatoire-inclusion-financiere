@@ -1,0 +1,76 @@
+province_code,province_name,region_code,cluster,type,supplementary
+10071,Assa-Zag,10,4,Provinces rurales sous-desservies,False
+10261,Guelmim,10,2,Pôles urbains bien desservis,False
+10473,Sidi Ifni,10,4,Provinces rurales sous-desservies,False
+1051,Al Hoceima,1,3,Provinces intermédiaires,False
+10521,Tan-Tan,10,2,Pôles urbains bien desservis,False
+11121,Boujdour,11,3,Provinces intermédiaires,False
+11221,Es-Semara,11,3,Provinces intermédiaires,False
+11321,Laâyoune,11,2,Pôles urbains bien desservis,False
+1151,Chefchaouen,1,4,Provinces rurales sous-desservies,False
+11537,Tarfaya,11,2,Pôles urbains bien desservis,False
+1227,Fahs-Anjra,1,4,Provinces rurales sous-desservies,False
+12391,Oued Ed-Dahab,12,2,Pôles urbains bien desservis,False
+1331,Larache,1,3,Provinces intermédiaires,False
+1405,Ouezzane,1,4,Provinces rurales sous-desservies,False
+1511,Tanger-Assilah,1,2,Pôles urbains bien desservis,False
+1571,Tétouan,1,2,Pôles urbains bien desservis,False
+1573,M'diq-Fnideq,1,2,Pôles urbains bien desservis,False
+2113,Berkane,2,2,Pôles urbains bien desservis,False
+2167,Driouch,2,3,Provinces intermédiaires,False
+2251,Figuig,2,3,Provinces intermédiaires,False
+2265,Guercif,2,3,Provinces intermédiaires,False
+2275,Jerada,2,3,Provinces intermédiaires,False
+2381,Nador,2,2,Pôles urbains bien desservis,False
+2411,Oujda-Angad,2,2,Pôles urbains bien desservis,False
+2533,Taourirt,2,3,Provinces intermédiaires,False
+3061,Meknès,3,2,Pôles urbains bien desservis,False
+3131,Boulemane,3,4,Provinces rurales sous-desservies,False
+3171,El Hajeb,3,3,Provinces intermédiaires,False
+3231,Fès,3,2,Pôles urbains bien desservis,False
+3271,Ifrane,3,3,Provinces intermédiaires,False
+3451,Sefrou,3,3,Provinces intermédiaires,False
+3531,Taounate,3,4,Provinces rurales sous-desservies,False
+3561,Taza,3,3,Provinces intermédiaires,False
+4281,Kénitra,4,3,Provinces intermédiaires,False
+4291,Khémisset,4,3,Provinces intermédiaires,False
+4421,Rabat,4,1,Métropoles financières,False
+4441,Salé,4,2,Pôles urbains bien desservis,False
+4481,Sidi Kacem,4,4,Provinces rurales sous-desservies,False
+4491,Sidi Slimane,4,3,Provinces intermédiaires,False
+4501,Skhirate-Témara,4,2,Pôles urbains bien desservis,False
+5081,Azilal,5,4,Provinces rurales sous-desservies,False
+5091,Béni Mellal,5,2,Pôles urbains bien desservis,False
+5255,Fquih Ben Salah,5,3,Provinces intermédiaires,False
+5301,Khénifra,5,3,Provinces intermédiaires,False
+5311,Khouribga,5,2,Pôles urbains bien desservis,False
+6111,Benslimane,6,3,Provinces intermédiaires,False
+6117,Berrechid,6,3,Provinces intermédiaires,False
+6141,Casablanca,6,1,Métropoles financières,False
+6181,El Jadida,6,3,Provinces intermédiaires,False
+6355,Médiouna,6,4,Provinces rurales sous-desservies,False
+6371,Mohammadia,6,2,Pôles urbains bien desservis,False
+6385,Nouaceur,6,3,Provinces intermédiaires,False
+6461,Settat,6,3,Provinces intermédiaires,False
+6467,Sidi Bennour,6,4,Provinces rurales sous-desservies,False
+7041,Al Haouz,7,4,Provinces rurales sous-desservies,False
+7161,Chichaoua,7,4,Provinces rurales sous-desservies,False
+7191,El Kelâa Des-Sraghna,7,4,Provinces rurales sous-desservies,False
+7211,Essaouira,7,4,Provinces rurales sous-desservies,False
+7351,Marrakech,7,2,Pôles urbains bien desservis,False
+7427,Rehamna,7,4,Provinces rurales sous-desservies,False
+7431,Safi,7,3,Provinces intermédiaires,False
+7585,Youssoufia,7,4,Provinces rurales sous-desservies,False
+8201,Errachidia,8,3,Provinces intermédiaires,False
+8363,Midelt,8,3,Provinces intermédiaires,False
+8401,Ouarzazate,8,3,Provinces intermédiaires,False
+8577,Tinghir,8,4,Provinces rurales sous-desservies,False
+8587,Zagora,8,4,Provinces rurales sous-desservies,False
+9001,Agadir-Ida-Ou-Tanane,9,2,Pôles urbains bien desservis,False
+9163,Chtouka-Aït Baha,9,4,Provinces rurales sous-desservies,False
+9273,Inezgane-Aït Melloul,9,2,Pôles urbains bien desservis,False
+9541,Taroudannt,9,3,Provinces intermédiaires,False
+9551,Tata,9,4,Provinces rurales sous-desservies,False
+9581,Tiznit,9,2,Pôles urbains bien desservis,False
+12066,Aousserd,12,3,Provinces intermédiaires,True
+3591,Moulay Yacoub,3,4,Provinces rurales sous-desservies,True

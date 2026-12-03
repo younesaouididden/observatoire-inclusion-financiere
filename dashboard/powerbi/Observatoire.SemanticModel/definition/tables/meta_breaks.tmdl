@@ -1,0 +1,47 @@
+table meta_breaks
+	lineageTag: 7e91421c-f72b-5744-b77e-994fccb32782
+
+	column year
+		dataType: int64
+		lineageTag: ed215556-4536-573e-970e-3ad13cbe43c7
+		summarizeBy: none
+		sourceColumn: year
+
+	column series
+		dataType: string
+		lineageTag: cf4e2eda-2352-5902-a0a3-fc82e0edd5bd
+		summarizeBy: none
+		sourceColumn: series
+
+	column kind
+		dataType: string
+		lineageTag: 63574390-560b-5836-88cc-d63829da1087
+		summarizeBy: none
+		sourceColumn: kind
+
+	column description
+		dataType: string
+		lineageTag: b4ea38e3-4153-59f3-9b37-ad997b537291
+		summarizeBy: none
+		sourceColumn: description
+
+	column treatment
+		dataType: string
+		lineageTag: 38eaa89d-7bb6-526d-8fb2-f0b49a43aeb0
+		summarizeBy: none
+		sourceColumn: treatment
+
+	column year_label
+		dataType: string
+		lineageTag: a191de63-98ca-5d49-b98d-3abaf0b06595
+		summarizeBy: none
+		sourceColumn: year_label
+
+	partition meta_breaks = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "meta_breaks.parquet"))
+				in
+				    Source
+

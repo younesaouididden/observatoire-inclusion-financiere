@@ -1,0 +1,161 @@
+table fact_region_year
+	lineageTag: 513b3ad7-88f3-5878-9fd7-b92ba1fec268
+
+	column year
+		dataType: int64
+		lineageTag: be57c58c-9ec8-586b-b22b-5716533d6755
+		summarizeBy: none
+		sourceColumn: year
+
+	column region_code
+		dataType: string
+		lineageTag: 97400940-a314-5d28-9d7c-b87a359cd6a4
+		summarizeBy: none
+		sourceColumn: region_code
+
+	column branches
+		dataType: double
+		formatString: #,0
+		lineageTag: 932fd3fb-e5b3-5e9b-96f6-0a9326a50831
+		summarizeBy: sum
+		sourceColumn: branches
+
+	column accounts_resident
+		dataType: double
+		formatString: #,0
+		lineageTag: 57051ee2-9f12-5ca1-9cfe-fc0a367727c6
+		summarizeBy: sum
+		sourceColumn: accounts_resident
+
+	column accounts_core_all_depositors
+		dataType: double
+		lineageTag: 13929a46-0aad-53f7-baec-45140f3d164e
+		summarizeBy: sum
+		sourceColumn: accounts_core_all_depositors
+
+	column population
+		dataType: double
+		formatString: #,0
+		lineageTag: 7eaf2fe9-24dc-5e9f-a483-22c844e2ba07
+		summarizeBy: sum
+		sourceColumn: population
+
+	column branches_per_10k
+		dataType: double
+		formatString: 0.00
+		lineageTag: 30824f38-1ac2-573c-a69f-9a2039694048
+		summarizeBy: none
+		sourceColumn: branches_per_10k
+
+	column accounts_resident_per_1000
+		dataType: double
+		formatString: #,0
+		lineageTag: 0e9d9e16-528a-50c1-becd-59f94a57a44a
+		summarizeBy: none
+		sourceColumn: accounts_resident_per_1000
+
+	column resident_deposits_mad_per_inh
+		dataType: double
+		formatString: #,0
+		lineageTag: 8af4dacb-f060-580a-abbd-6c094e3eaa84
+		summarizeBy: none
+		sourceColumn: resident_deposits_mad_per_inh
+
+	column deposits_mad_per_inh
+		dataType: double
+		formatString: #,0
+		lineageTag: 1fbc697c-4e13-52ca-ac83-296fa97e6526
+		summarizeBy: none
+		sourceColumn: deposits_mad_per_inh
+
+	column credits_mad_per_inh
+		dataType: double
+		formatString: #,0
+		lineageTag: 7e7eea54-0e98-5a96-ab79-e136a61216ce
+		summarizeBy: none
+		sourceColumn: credits_mad_per_inh
+
+	column credit_to_deposit
+		dataType: double
+		formatString: 0.00
+		lineageTag: c2ed77bf-c908-5bc2-8bd7-a5c2476a36b2
+		summarizeBy: none
+		sourceColumn: credit_to_deposit
+
+	column share_branches
+		dataType: double
+		lineageTag: eb90aa46-091f-5250-bfc6-555cc89f60a1
+		summarizeBy: none
+		sourceColumn: share_branches
+
+	column share_deposits
+		dataType: double
+		lineageTag: 9ea7d919-23f0-5425-ba3a-d1edf5a998b2
+		summarizeBy: none
+		sourceColumn: share_deposits
+
+	column share_credits
+		dataType: double
+		lineageTag: 8794b0cb-c7cb-5cf1-9517-c557faa5c665
+		summarizeBy: none
+		sourceColumn: share_credits
+
+	column share_accounts_resident
+		dataType: double
+		lineageTag: d740be17-cb2b-5902-ae0c-27e81efcfeb4
+		summarizeBy: none
+		sourceColumn: share_accounts_resident
+
+	column share_population
+		dataType: double
+		lineageTag: 5908e0e6-8018-5b40-a105-aea1a72043d5
+		summarizeBy: none
+		sourceColumn: share_population
+
+	column mre_share_accounts
+		dataType: double
+		lineageTag: 372f53c0-61f6-58c2-a202-e16457d89f72
+		summarizeBy: none
+		sourceColumn: mre_share_accounts
+
+	column nonresident_share_accounts
+		dataType: double
+		lineageTag: cff53fcd-610a-59c5-beb3-bc876da92a70
+		summarizeBy: none
+		sourceColumn: nonresident_share_accounts
+
+	column nonresident_share_amount
+		dataType: double
+		lineageTag: 1ccbd22b-774d-5d5e-b13f-82cba10b1a69
+		summarizeBy: none
+		sourceColumn: nonresident_share_amount
+
+	column deposits_mmad
+		dataType: double
+		formatString: #,0
+		lineageTag: dbe7394c-413f-578e-849c-1a0063e17dff
+		summarizeBy: sum
+		sourceColumn: deposits_mmad
+
+	column credits_mmad
+		dataType: double
+		formatString: #,0
+		lineageTag: d03b9bba-fe56-5a6a-89a2-2cd1f3bf437b
+		summarizeBy: sum
+		sourceColumn: credits_mmad
+
+	column resident_deposits_mmad
+		dataType: double
+		formatString: #,0
+		lineageTag: 21b6aa5b-737a-57f2-a5f5-223edde0e474
+		summarizeBy: sum
+		sourceColumn: resident_deposits_mmad
+
+	partition fact_region_year = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_region_year.parquet"))
+				in
+				    Source
+

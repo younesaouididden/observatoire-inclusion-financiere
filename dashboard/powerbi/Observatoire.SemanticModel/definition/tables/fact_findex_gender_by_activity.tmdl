@@ -1,0 +1,44 @@
+table fact_findex_gender_by_activity
+	lineageTag: cea656ed-38cb-5f10-9b1b-0767698e9f45
+
+	column group
+		dataType: string
+		lineageTag: ba986307-187e-53b9-a0b5-4fc3b78b1a25
+		summarizeBy: none
+		sourceColumn: group
+
+	column ame_pts
+		dataType: double
+		formatString: 0
+		lineageTag: 9c556aae-fa98-58af-8c03-4560db6bfb53
+		summarizeBy: none
+		sourceColumn: ame_pts
+
+	column ci_low
+		dataType: double
+		formatString: 0
+		lineageTag: 0831807e-2cac-5821-8d68-ee701a72a349
+		summarizeBy: none
+		sourceColumn: ci_low
+
+	column ci_high
+		dataType: double
+		formatString: 0
+		lineageTag: ba4c02e2-be4b-5c96-bd0c-73a76270ca2e
+		summarizeBy: none
+		sourceColumn: ci_high
+
+	column reps
+		dataType: int64
+		lineageTag: 16ec44c3-2d96-5fc9-a8d4-86d0b59b7d28
+		summarizeBy: none
+		sourceColumn: reps
+
+	partition fact_findex_gender_by_activity = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_findex_gender_by_activity.parquet"))
+				in
+				    Source
+

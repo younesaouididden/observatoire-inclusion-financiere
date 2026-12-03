@@ -1,0 +1,37 @@
+table fact_lorenz_provinces
+	lineageTag: 12d5b926-2da6-513d-bf90-abaa8bf9adad
+
+	column resource
+		dataType: string
+		lineageTag: 9023976b-df14-5a38-9854-46654ee207cf
+		summarizeBy: none
+		sourceColumn: resource
+
+	column point
+		dataType: int64
+		lineageTag: 1533c8e7-d5a5-574b-adac-58095aca5b8e
+		summarizeBy: none
+		sourceColumn: point
+
+	column cum_population_share
+		dataType: double
+		formatString: 0 %
+		lineageTag: c0ed2a07-10b1-588a-af32-4ae29eaf5e77
+		summarizeBy: none
+		sourceColumn: cum_population_share
+
+	column cum_resource_share
+		dataType: double
+		formatString: 0 %
+		lineageTag: accde98a-ef35-550b-a35b-b960771ea1d4
+		summarizeBy: none
+		sourceColumn: cum_resource_share
+
+	partition fact_lorenz_provinces = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_lorenz_provinces.parquet"))
+				in
+				    Source
+

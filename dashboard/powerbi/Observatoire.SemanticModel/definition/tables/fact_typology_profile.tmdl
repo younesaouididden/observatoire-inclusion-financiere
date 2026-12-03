@@ -1,0 +1,90 @@
+table fact_typology_profile
+	lineageTag: 720390fd-f8bf-500b-881a-266f1d993380
+
+	column typology_group
+		dataType: int64
+		lineageTag: f2ccb69b-1c30-5f78-878b-6fa25e34ea92
+		summarizeBy: none
+		sourceColumn: typology_group
+
+	column typology_label
+		dataType: string
+		lineageTag: 769a2852-3047-5746-8cfc-0025d764b527
+		summarizeBy: none
+		sourceColumn: typology_label
+
+	column branches_per_10k
+		dataType: double
+		formatString: 0.00
+		lineageTag: 09c804ba-4816-5ead-88ff-d5d86a6a366c
+		summarizeBy: none
+		sourceColumn: branches_per_10k
+
+	column resident_deposits_mad_per_inh
+		dataType: double
+		formatString: #,0
+		lineageTag: b8a18f40-7816-5a5b-87d1-9f390af5720d
+		summarizeBy: none
+		sourceColumn: resident_deposits_mad_per_inh
+
+	column credits_mad_per_inh
+		dataType: double
+		formatString: #,0
+		lineageTag: 978e615a-1d4c-5130-b910-f26292cccbd4
+		summarizeBy: none
+		sourceColumn: credits_mad_per_inh
+
+	column accounts_resident_per_1000
+		dataType: double
+		formatString: #,0
+		lineageTag: fe4855a5-3864-5c48-a79b-9f5e3f77f5b8
+		summarizeBy: none
+		sourceColumn: accounts_resident_per_1000
+
+	column urban_share
+		dataType: double
+		formatString: 0.0 %
+		lineageTag: 84b7ff98-e069-5aa2-a836-3e4e7453c443
+		summarizeBy: none
+		sourceColumn: urban_share
+
+	column n_provinces
+		dataType: int64
+		lineageTag: 36e86a0e-3e81-569a-a7dd-c42f6dbc4978
+		summarizeBy: none
+		sourceColumn: n_provinces
+
+	column n_supplementary
+		dataType: int64
+		lineageTag: b1c928c9-db55-542e-af0b-95fc166cdc4e
+		summarizeBy: none
+		sourceColumn: n_supplementary
+
+	column population
+		dataType: double
+		formatString: #,0
+		lineageTag: 58a24cf5-d28a-51a9-924b-ed82fc2a9710
+		summarizeBy: sum
+		sourceColumn: population
+
+	column population_share
+		dataType: double
+		formatString: 0 %
+		lineageTag: 017c7633-fe96-5e65-a5b2-d1b65db3295a
+		summarizeBy: none
+		sourceColumn: population_share
+
+	column examples
+		dataType: string
+		lineageTag: 435e224c-6ff8-589b-a1a9-cdf5e7ff01dc
+		summarizeBy: none
+		sourceColumn: examples
+
+	partition fact_typology_profile = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_typology_profile.parquet"))
+				in
+				    Source
+

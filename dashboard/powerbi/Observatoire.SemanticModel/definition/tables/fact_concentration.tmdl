@@ -1,0 +1,67 @@
+table fact_concentration
+	lineageTag: c57e56cc-666a-5e6b-8e51-2a909375d420
+
+	column resource
+		dataType: string
+		lineageTag: 1f609017-a29d-53ec-8919-7861af670ca7
+		summarizeBy: none
+		sourceColumn: resource
+		sortByColumn: resource_order
+
+	column gini_vs_population
+		dataType: double
+		lineageTag: 1f0eebdc-f7e8-5e4d-9128-9712795be44d
+		summarizeBy: none
+		sourceColumn: gini_vs_population
+
+	column hhi
+		dataType: double
+		lineageTag: bc4445b3-70b4-5677-add3-0e338155a0e0
+		summarizeBy: none
+		sourceColumn: hhi
+
+	column top3_share
+		dataType: double
+		lineageTag: c35e4d91-e573-5183-8a4d-3fcb0bcd063f
+		summarizeBy: none
+		sourceColumn: top3_share
+
+	column max_share
+		dataType: double
+		lineageTag: c024a31e-dcf3-5bc5-b5f7-0dee0b10da24
+		summarizeBy: none
+		sourceColumn: max_share
+
+	column cv_per_capita
+		dataType: double
+		lineageTag: ffcdae65-b3e4-5a1d-823d-e21e58919fba
+		summarizeBy: none
+		sourceColumn: cv_per_capita
+
+	column level
+		dataType: string
+		lineageTag: 4a226dda-c625-5ccc-8342-fcc663e5f852
+		summarizeBy: none
+		sourceColumn: level
+
+	column casablanca_settat_share
+		dataType: double
+		formatString: 0 %
+		lineageTag: 5733657a-b31c-57ba-ab73-1e0ff1c926b0
+		summarizeBy: none
+		sourceColumn: casablanca_settat_share
+
+	column resource_order
+		dataType: int64
+		lineageTag: 8ecd8c1d-1231-54ae-8413-ad09060d4eb3
+		summarizeBy: none
+		sourceColumn: resource_order
+
+	partition fact_concentration = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_concentration.parquet"))
+				in
+				    Source
+

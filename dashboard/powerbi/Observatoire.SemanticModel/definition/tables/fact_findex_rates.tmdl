@@ -1,0 +1,35 @@
+table fact_findex_rates
+	lineageTag: 00b8936a-93fc-57c5-8778-8d70f8908686
+
+	column variable
+		dataType: string
+		lineageTag: 1491f908-06d8-513f-918c-9f2d06565355
+		summarizeBy: none
+		sourceColumn: variable
+
+	column value
+		dataType: string
+		lineageTag: 71e7e3fc-10bf-5efb-9b61-822b73861732
+		summarizeBy: none
+		sourceColumn: value
+
+	column rate_pct
+		dataType: double
+		lineageTag: 631c1641-3a32-55e5-8166-7229ae177365
+		summarizeBy: none
+		sourceColumn: rate_pct
+
+	column n
+		dataType: double
+		lineageTag: 4461622a-50b2-5146-8d52-233b4806edc1
+		summarizeBy: sum
+		sourceColumn: n
+
+	partition fact_findex_rates = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_findex_rates.parquet"))
+				in
+				    Source
+

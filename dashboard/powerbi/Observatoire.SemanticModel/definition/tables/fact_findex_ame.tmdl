@@ -1,0 +1,69 @@
+table fact_findex_ame
+	lineageTag: 882a2e64-3731-59c0-ab1c-565150d4c010
+
+	column characteristic
+		dataType: string
+		lineageTag: 74a933aa-0cd9-5c05-8e66-1afe8b595476
+		summarizeBy: none
+		sourceColumn: characteristic
+		sortByColumn: order
+
+	column ame_pts
+		dataType: double
+		formatString: 0
+		lineageTag: 0b6603b5-bd41-5a99-bdd4-65e2dcc47a7a
+		summarizeBy: none
+		sourceColumn: ame_pts
+
+	column ci_low
+		dataType: double
+		formatString: 0
+		lineageTag: bddf266b-421d-5900-a901-b61a7db8d844
+		summarizeBy: none
+		sourceColumn: ci_low
+
+	column ci_high
+		dataType: double
+		formatString: 0
+		lineageTag: b93f6c88-b197-5f57-94ed-9a3722e64308
+		summarizeBy: none
+		sourceColumn: ci_high
+
+	column share_draws_same_sign
+		dataType: double
+		lineageTag: 1c870053-11e6-56cd-bfa6-9783599b415b
+		summarizeBy: none
+		sourceColumn: share_draws_same_sign
+
+	column reps
+		dataType: int64
+		lineageTag: 9252e09f-23f4-54c2-bca5-cbe4c2927396
+		summarizeBy: none
+		sourceColumn: reps
+
+	column significant
+		dataType: boolean
+		lineageTag: 89e804d0-94a1-5343-b9a9-56a5d24f5cf6
+		summarizeBy: none
+		sourceColumn: significant
+
+	column order
+		dataType: int64
+		lineageTag: cc9903fd-6535-57eb-b8df-c0b0fe20d4f9
+		summarizeBy: none
+		sourceColumn: order
+
+	column significance
+		dataType: string
+		lineageTag: af0b063d-45f8-5bc0-b236-69defbdae35c
+		summarizeBy: none
+		sourceColumn: significance
+
+	partition fact_findex_ame = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_findex_ame.parquet"))
+				in
+				    Source
+

@@ -1,0 +1,56 @@
+table fact_profile_sex_long
+	lineageTag: 8b7207ec-ce7d-5bd6-b929-40cf4c1d9cee
+
+	column year
+		dataType: int64
+		lineageTag: 0cc54bdb-4710-59d8-b71d-b587a1dab103
+		summarizeBy: none
+		sourceColumn: year
+
+	column after_break
+		dataType: boolean
+		lineageTag: d942d1b8-0087-5bc8-8c99-76cd9e15ff8e
+		summarizeBy: none
+		sourceColumn: after_break
+
+	column series
+		dataType: string
+		lineageTag: be1ec071-dcf0-506e-a42f-86f35de5496b
+		summarizeBy: none
+		sourceColumn: series
+
+	column holding_rate_pct
+		dataType: double
+		formatString: 0
+		lineageTag: 1cae21ca-61f4-56b7-9e3a-05a092c1148f
+		summarizeBy: none
+		sourceColumn: holding_rate_pct
+
+	column sex
+		dataType: string
+		lineageTag: c6e962b9-f765-5e75-afb8-0dddfca480fc
+		summarizeBy: none
+		sourceColumn: sex
+		sortByColumn: sex_order
+
+	column sex_order
+		dataType: int64
+		lineageTag: 3c89e60e-4a95-5f59-87b5-f5e02bcd4e2a
+		summarizeBy: none
+		sourceColumn: sex_order
+
+	column year_axis
+		dataType: string
+		lineageTag: 486f4246-eeec-5292-bbe5-be88e0762857
+		summarizeBy: none
+		sourceColumn: year_axis
+		sortByColumn: year
+
+	partition fact_profile_sex_long = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_profile_sex_long.parquet"))
+				in
+				    Source
+

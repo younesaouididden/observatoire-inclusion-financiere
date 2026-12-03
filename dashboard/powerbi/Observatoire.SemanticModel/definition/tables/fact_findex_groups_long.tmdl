@@ -1,0 +1,70 @@
+table fact_findex_groups_long
+	lineageTag: 3bb562f4-6d40-5c48-8c00-c6f267d71667
+
+	column group
+		dataType: string
+		lineageTag: f3074dfe-4bbb-56b7-8eb9-18d08539cab7
+		summarizeBy: none
+		sourceColumn: group
+		sortByColumn: group_order
+
+	column group_order
+		dataType: int64
+		lineageTag: e76fab9e-f608-5362-ad7b-61f51ebdd70e
+		summarizeBy: none
+		sourceColumn: group_order
+
+	column n
+		dataType: int64
+		lineageTag: ce71bcc6-9a07-5006-8ad1-35cc83384fa9
+		summarizeBy: sum
+		sourceColumn: n
+
+	column measure_key
+		dataType: string
+		lineageTag: d1e35ec5-23c2-5acd-af0c-b29a71db69d3
+		summarizeBy: none
+		sourceColumn: measure_key
+
+	column pct
+		dataType: double
+		formatString: 0
+		lineageTag: 6435b54d-78c9-51f3-b462-10727c98c577
+		summarizeBy: none
+		sourceColumn: pct
+
+	column ci_low
+		dataType: double
+		formatString: 0
+		lineageTag: f233c534-4439-508a-9d47-618da0536912
+		summarizeBy: none
+		sourceColumn: ci_low
+
+	column ci_high
+		dataType: double
+		formatString: 0
+		lineageTag: 96f449e2-6840-56f8-8323-888904b18285
+		summarizeBy: none
+		sourceColumn: ci_high
+
+	column measure
+		dataType: string
+		lineageTag: 65d0b619-ccac-55c9-b275-5234968cee40
+		summarizeBy: none
+		sourceColumn: measure
+		sortByColumn: measure_order
+
+	column measure_order
+		dataType: int64
+		lineageTag: 16a44253-2f31-50cc-a376-3f3d22aafe11
+		summarizeBy: none
+		sourceColumn: measure_order
+
+	partition fact_findex_groups_long = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_findex_groups_long.parquet"))
+				in
+				    Source
+

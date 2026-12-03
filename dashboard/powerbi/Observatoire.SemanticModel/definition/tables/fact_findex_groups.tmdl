@@ -1,0 +1,84 @@
+table fact_findex_groups
+	lineageTag: 67df5976-773d-5446-bd91-45683abd50fe
+
+	column group
+		dataType: string
+		lineageTag: f362f5d0-01b6-5f14-9352-861f1849c256
+		summarizeBy: none
+		sourceColumn: group
+		sortByColumn: group_order
+
+	column rate_pct
+		dataType: double
+		lineageTag: baf94b84-3d5e-56c1-b99b-fec1fee80a24
+		summarizeBy: none
+		sourceColumn: rate_pct
+
+	column share_adults_pct
+		dataType: double
+		lineageTag: 375fc7e1-f3ac-5ff7-98ac-5dd1834ed478
+		summarizeBy: none
+		sourceColumn: share_adults_pct
+
+	column share_unbanked_pct
+		dataType: double
+		lineageTag: 057b6d51-810a-5f95-86d6-e8d7b9018f64
+		summarizeBy: none
+		sourceColumn: share_unbanked_pct
+
+	column rate_pct_ci_low
+		dataType: double
+		lineageTag: 7d195921-f614-5c14-8857-545aec98a0e7
+		summarizeBy: none
+		sourceColumn: rate_pct_ci_low
+
+	column rate_pct_ci_high
+		dataType: double
+		lineageTag: 1930aee7-9c8c-53e3-9a5d-5e52afe83e06
+		summarizeBy: none
+		sourceColumn: rate_pct_ci_high
+
+	column share_adults_pct_ci_low
+		dataType: double
+		lineageTag: 4da75521-8348-5a55-b2b0-bb7c0ad8aa74
+		summarizeBy: none
+		sourceColumn: share_adults_pct_ci_low
+
+	column share_adults_pct_ci_high
+		dataType: double
+		lineageTag: ce2a6b8f-7cfc-54fb-8556-d81bbe138871
+		summarizeBy: none
+		sourceColumn: share_adults_pct_ci_high
+
+	column share_unbanked_pct_ci_low
+		dataType: double
+		lineageTag: c2c34864-d613-594b-a22e-2a973f64667e
+		summarizeBy: none
+		sourceColumn: share_unbanked_pct_ci_low
+
+	column share_unbanked_pct_ci_high
+		dataType: double
+		lineageTag: 22306ccf-dbda-5160-8a72-c7bf20259f76
+		summarizeBy: none
+		sourceColumn: share_unbanked_pct_ci_high
+
+	column n
+		dataType: int64
+		lineageTag: fc43b38b-c442-588b-bbe4-f200344fb04b
+		summarizeBy: sum
+		sourceColumn: n
+
+	column group_order
+		dataType: int64
+		lineageTag: 9944e30b-c6ae-501a-b8d0-14f00b8839f5
+		summarizeBy: none
+		sourceColumn: group_order
+
+	partition fact_findex_groups = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_findex_groups.parquet"))
+				in
+				    Source
+

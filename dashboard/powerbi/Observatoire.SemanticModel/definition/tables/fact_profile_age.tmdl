@@ -1,0 +1,48 @@
+table fact_profile_age
+	lineageTag: 487c5a60-866e-59c3-9d6c-0b8c1ff5a23b
+
+	column year
+		dataType: int64
+		lineageTag: a9d277f9-8e48-548b-843a-b14e89f66135
+		summarizeBy: none
+		sourceColumn: year
+
+	column age_group
+		dataType: string
+		lineageTag: 8d70457e-f0fb-54c9-bda5-906171646d99
+		summarizeBy: none
+		sourceColumn: age_group
+		sortByColumn: age_order
+
+	column rate_women
+		dataType: double
+		lineageTag: 085c6be9-6170-59a0-9cf4-3380ccc57e39
+		summarizeBy: none
+		sourceColumn: rate_women
+
+	column rate_men
+		dataType: double
+		lineageTag: aceb14d0-63b8-53f7-b24f-cf331f875dc6
+		summarizeBy: none
+		sourceColumn: rate_men
+
+	column gap_pts
+		dataType: double
+		lineageTag: 1a084745-063d-595d-a01e-de8b0897f35d
+		summarizeBy: none
+		sourceColumn: gap_pts
+
+	column age_order
+		dataType: int64
+		lineageTag: 7f0b3a8a-f8bb-5615-8434-c27c98c7b013
+		summarizeBy: none
+		sourceColumn: age_order
+
+	partition fact_profile_age = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_profile_age.parquet"))
+				in
+				    Source
+

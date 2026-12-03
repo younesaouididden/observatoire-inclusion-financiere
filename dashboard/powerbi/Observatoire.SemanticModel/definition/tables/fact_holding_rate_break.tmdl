@@ -1,0 +1,41 @@
+table fact_holding_rate_break
+	lineageTag: f3ecf10b-b52d-5638-a5da-15300b5459e7
+
+	column year_label
+		dataType: string
+		lineageTag: b79a934e-f1b5-5209-b45e-571dd424d611
+		summarizeBy: none
+		sourceColumn: year_label
+
+	column active_holders_m
+		dataType: double
+		lineageTag: 6e5b0b03-31ec-5dcb-bdd2-b4dbfa4a48f7
+		summarizeBy: none
+		sourceColumn: active_holders_m
+
+	column adult_population_m
+		dataType: double
+		lineageTag: bcc185da-af91-5eee-a146-60d54bc0d894
+		summarizeBy: none
+		sourceColumn: adult_population_m
+
+	column rate_recomputed_pct
+		dataType: double
+		lineageTag: c6615dfb-6820-5e20-9f2c-5c0023a98e6f
+		summarizeBy: none
+		sourceColumn: rate_recomputed_pct
+
+	column rate_published_pct
+		dataType: double
+		lineageTag: b0c1aea1-5c9c-5aa0-9b62-ebe5d673869e
+		summarizeBy: none
+		sourceColumn: rate_published_pct
+
+	partition fact_holding_rate_break = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_holding_rate_break.parquet"))
+				in
+				    Source
+

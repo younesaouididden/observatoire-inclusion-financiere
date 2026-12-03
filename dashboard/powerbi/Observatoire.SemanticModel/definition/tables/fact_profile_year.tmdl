@@ -1,0 +1,103 @@
+table fact_profile_year
+	lineageTag: d79171a0-238b-5f1a-9a97-83ff07e7671e
+
+	column year
+		dataType: int64
+		lineageTag: a59b1c5a-e5f7-526a-8ab6-d33800d7cdda
+		summarizeBy: none
+		sourceColumn: year
+
+	column rate_all
+		dataType: double
+		formatString: 0
+		lineageTag: b3dd2499-6425-5e3a-b6f8-356e734537aa
+		summarizeBy: none
+		sourceColumn: rate_all
+
+	column rate_men
+		dataType: double
+		lineageTag: a515d74b-e071-5b3a-8b8c-200176774052
+		summarizeBy: none
+		sourceColumn: rate_men
+
+	column rate_women
+		dataType: double
+		lineageTag: a61e3ab0-3607-5a63-a07d-fca461927e89
+		summarizeBy: none
+		sourceColumn: rate_women
+
+	column gap_pts
+		dataType: double
+		lineageTag: e39a7248-3f1d-52fb-8c32-42afbe613be2
+		summarizeBy: none
+		sourceColumn: gap_pts
+
+	column female_to_male
+		dataType: double
+		formatString: 0.00
+		lineageTag: 63923540-93cc-5888-b05f-fc585711ea3d
+		summarizeBy: none
+		sourceColumn: female_to_male
+
+	column after_break
+		dataType: boolean
+		lineageTag: d3b64dc8-1df9-568f-b2f3-631b0e632794
+		summarizeBy: none
+		sourceColumn: after_break
+
+	column holders_moroccan_resident_m
+		dataType: double
+		lineageTag: bca16178-42ee-5699-ad84-6170472b94b9
+		summarizeBy: none
+		sourceColumn: holders_moroccan_resident_m
+
+	column holders_active_m
+		dataType: double
+		lineageTag: 61663d95-4ac3-55a0-840b-f9c5ae0769ed
+		summarizeBy: none
+		sourceColumn: holders_active_m
+
+	column women_share_holders_pct
+		dataType: double
+		lineageTag: 4d76ebd4-03e2-5693-a325-c491c13b8536
+		summarizeBy: none
+		sourceColumn: women_share_holders_pct
+
+	column first_time_holders_k
+		dataType: double
+		lineageTag: 0c9d424e-5dc6-5a65-8648-19a46cf9a8a5
+		summarizeBy: none
+		sourceColumn: first_time_holders_k
+
+	column first_time_women_share_pct
+		dataType: double
+		lineageTag: eae80d77-97aa-5a5e-9e93-332f9d10dccb
+		summarizeBy: none
+		sourceColumn: first_time_women_share_pct
+
+	column multi_banked_pct
+		dataType: double
+		lineageTag: 03c90f98-3f30-56ec-bd3c-e831c0f7af0d
+		summarizeBy: none
+		sourceColumn: multi_banked_pct
+
+	column first_time_women_k
+		dataType: double
+		lineageTag: 6e42682b-9f54-5d46-af27-7a3198bc583f
+		summarizeBy: none
+		sourceColumn: first_time_women_k
+
+	column first_time_vs_stock_pts
+		dataType: double
+		lineageTag: 7c31086f-7e49-5680-9473-146cbe6c773b
+		summarizeBy: none
+		sourceColumn: first_time_vs_stock_pts
+
+	partition fact_profile_year = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_profile_year.parquet"))
+				in
+				    Source
+

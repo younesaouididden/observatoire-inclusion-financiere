@@ -1,0 +1,44 @@
+relationship e2b62191-ca94-588b-93b4-2de4ca613912
+	fromColumn: fact_region_year.region_code
+	toColumn: dim_region.region_code
+
+relationship 0ce350cb-5fe0-5372-b51b-e8c59e8d8f5c
+	fromColumn: fact_region_year.year
+	toColumn: dim_year.year
+
+relationship 20e7e0fc-4875-552a-914e-6c2c25e9f915
+	fromColumn: fact_province_year.province_code
+	toColumn: dim_province.province_code
+
+relationship c9900b43-17ff-5d3e-973a-5beb31ab0abc
+	fromColumn: fact_province_year.year
+	toColumn: dim_year.year
+
+relationship 489c9692-0be4-5c43-80a6-52a1a81f7588
+	fromColumn: dim_province.region_code
+	toColumn: dim_region.region_code
+
+relationship b43a3093-1638-543b-b695-3b5beddef629
+	fromColumn: fact_region_branch_change.region_code
+	toColumn: dim_region.region_code
+
+relationship ef842f48-a097-55bd-a60f-08c15e573606
+	fromColumn: fact_province_branch_change.province_code
+	toColumn: dim_province.province_code
+
+relationship d34973cd-47e7-5263-8643-fc05dd030c7d
+	fromColumn: fact_national_year.year
+	toColumn: dim_year.year
+
+relationship cc9002fe-2ae6-502a-9487-9bdfbcbb32da
+	fromColumn: fact_profile_year.year
+	toColumn: dim_year.year
+
+relationship abdeef98-dd5e-5832-9ad6-005b6c025eb0
+	fromColumn: fact_profile_sex_long.year
+	toColumn: dim_year.year
+
+relationship 36e50a8b-bde8-5088-8216-337d3c71f72c
+	fromColumn: dim_province.typology_group
+	toColumn: fact_typology_profile.typology_group
+

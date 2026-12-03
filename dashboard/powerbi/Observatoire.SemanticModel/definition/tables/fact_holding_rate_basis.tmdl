@@ -1,0 +1,37 @@
+table fact_holding_rate_basis
+	lineageTag: 6094c54f-13c2-52b7-bb21-b6a4de5e9056
+
+	column year
+		dataType: int64
+		lineageTag: 42fd2b80-a19b-5007-832b-b4c467e5f397
+		summarizeBy: none
+		sourceColumn: year
+
+	column holding_rate_pct
+		dataType: double
+		formatString: 0
+		lineageTag: 58e5b3a9-1421-5d97-ad5e-0364746ce486
+		summarizeBy: none
+		sourceColumn: holding_rate_pct
+
+	column basis
+		dataType: string
+		lineageTag: bc30efb7-8cb5-568d-ba8c-c94ed9635a58
+		summarizeBy: none
+		sourceColumn: basis
+		sortByColumn: basis_order
+
+	column basis_order
+		dataType: int64
+		lineageTag: 0007f51f-ab9c-5e0e-bc9c-51fec8dd864f
+		summarizeBy: none
+		sourceColumn: basis_order
+
+	partition fact_holding_rate_basis = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_holding_rate_basis.parquet"))
+				in
+				    Source
+

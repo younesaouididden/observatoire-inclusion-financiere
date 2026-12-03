@@ -1,0 +1,42 @@
+table fact_province_branch_change
+	lineageTag: eecc59a8-6d8f-5399-a785-e057f2cf9567
+
+	column province_code
+		dataType: string
+		lineageTag: ce12bfb5-0d6d-5e99-a7e1-48a9b7940b3c
+		summarizeBy: none
+		sourceColumn: province_code
+
+	column branches_2019
+		dataType: double
+		lineageTag: a39ecf4a-145c-5a8b-9f18-aa9bda82f77f
+		summarizeBy: sum
+		sourceColumn: branches_2019
+
+	column branches_2025
+		dataType: double
+		lineageTag: 0599721e-7af9-5695-a6a2-545c05b69bea
+		summarizeBy: sum
+		sourceColumn: branches_2025
+
+	column branches_change
+		dataType: double
+		lineageTag: c481587e-100e-5258-821a-8a6dc5649d8a
+		summarizeBy: sum
+		sourceColumn: branches_change
+
+	column branches_change_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: f05c48bd-441b-53e3-987b-18d3cd2e3a44
+		summarizeBy: none
+		sourceColumn: branches_change_pct
+
+	partition fact_province_branch_change = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_province_branch_change.parquet"))
+				in
+				    Source
+

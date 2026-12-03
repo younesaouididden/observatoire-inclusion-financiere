@@ -1,0 +1,87 @@
+table fact_national_year
+	lineageTag: f64e2e7d-fe8a-5f1a-8987-a0292b4162c2
+
+	column year
+		dataType: int64
+		lineageTag: b31289aa-ad28-5895-bca6-0fb7c05b4322
+		summarizeBy: none
+		sourceColumn: year
+
+	column branches
+		dataType: double
+		formatString: #,0
+		lineageTag: a0887e46-b86f-5db5-8c68-b6db28607499
+		summarizeBy: sum
+		sourceColumn: branches
+
+	column accounts_core_all_depositors
+		dataType: double
+		lineageTag: f6f839f0-041f-518f-9f69-95c5d3ad7783
+		summarizeBy: sum
+		sourceColumn: accounts_core_all_depositors
+
+	column accounts_resident
+		dataType: double
+		formatString: #,0
+		lineageTag: 336a93af-cba9-5caa-94e0-e888d38bf507
+		summarizeBy: sum
+		sourceColumn: accounts_resident
+
+	column branches_per_10k
+		dataType: double
+		formatString: 0.00
+		lineageTag: f57fe7c4-b86f-5921-9656-7d7d478dc12d
+		summarizeBy: none
+		sourceColumn: branches_per_10k
+
+	column deposits_bn_mad
+		dataType: double
+		lineageTag: 10b4943f-16a0-50c2-bdde-e99548d8c9e7
+		summarizeBy: none
+		sourceColumn: deposits_bn_mad
+
+	column credits_bn_mad
+		dataType: double
+		lineageTag: 657aa3f6-d988-51ed-ab5f-5ee2885031a8
+		summarizeBy: none
+		sourceColumn: credits_bn_mad
+
+	column accounts_core_per_1000
+		dataType: double
+		lineageTag: bb24c537-a21b-5244-af47-8bf8d209ae6a
+		summarizeBy: none
+		sourceColumn: accounts_core_per_1000
+
+	column accounts_resident_per_1000
+		dataType: double
+		formatString: #,0
+		lineageTag: 563cb886-47ef-57ea-a859-96335eebe5da
+		summarizeBy: none
+		sourceColumn: accounts_resident_per_1000
+
+	column branches_index_2016
+		dataType: double
+		lineageTag: 6ce9ae93-3e88-56d1-a6e9-427037925118
+		summarizeBy: none
+		sourceColumn: branches_index_2016
+
+	column deposits_index_2016
+		dataType: double
+		lineageTag: 3c706483-372c-5c21-ba5b-fd063e3362b9
+		summarizeBy: none
+		sourceColumn: deposits_index_2016
+
+	column credits_index_2016
+		dataType: double
+		lineageTag: 8918815a-a354-56ee-94eb-eb0805f343a3
+		summarizeBy: none
+		sourceColumn: credits_index_2016
+
+	partition fact_national_year = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_national_year.parquet"))
+				in
+				    Source
+

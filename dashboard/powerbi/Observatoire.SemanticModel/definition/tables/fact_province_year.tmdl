@@ -1,0 +1,161 @@
+table fact_province_year
+	lineageTag: 09649982-f9af-5dc2-b4d8-3b42eb5ce4bd
+
+	column year
+		dataType: int64
+		lineageTag: 8e1b58fa-157c-5d9b-b91b-228f27395c9a
+		summarizeBy: none
+		sourceColumn: year
+
+	column province_code
+		dataType: string
+		lineageTag: 34a4d031-1bf6-52a7-a954-f46da740451d
+		summarizeBy: none
+		sourceColumn: province_code
+
+	column branches
+		dataType: double
+		formatString: #,0
+		lineageTag: de915210-1b94-5094-9276-df701c2dea3c
+		summarizeBy: sum
+		sourceColumn: branches
+
+	column accounts_resident
+		dataType: double
+		formatString: #,0
+		lineageTag: 07c74e83-bfbf-5f54-bf88-0004b4732f5c
+		summarizeBy: sum
+		sourceColumn: accounts_resident
+
+	column accounts_core_all_depositors
+		dataType: double
+		lineageTag: f8e3b28e-1749-5c06-8781-b735e34b889e
+		summarizeBy: sum
+		sourceColumn: accounts_core_all_depositors
+
+	column population
+		dataType: double
+		formatString: #,0
+		lineageTag: 2c6353d0-fbbe-5aa8-9afb-4c3eab5c07cb
+		summarizeBy: sum
+		sourceColumn: population
+
+	column branches_per_10k
+		dataType: double
+		formatString: 0.00
+		lineageTag: 60751b51-6ade-5c3e-b0b7-737ce50c221f
+		summarizeBy: none
+		sourceColumn: branches_per_10k
+
+	column accounts_resident_per_1000
+		dataType: double
+		formatString: #,0
+		lineageTag: 17441ec3-4314-56c9-beab-9261cc0ab7d7
+		summarizeBy: none
+		sourceColumn: accounts_resident_per_1000
+
+	column resident_deposits_mad_per_inh
+		dataType: double
+		formatString: #,0
+		lineageTag: b18a8633-af4c-50ed-94b4-c36dd5ba4179
+		summarizeBy: none
+		sourceColumn: resident_deposits_mad_per_inh
+
+	column deposits_mad_per_inh
+		dataType: double
+		formatString: #,0
+		lineageTag: 5a2f645e-db2d-58a5-ac93-1043777c7da4
+		summarizeBy: none
+		sourceColumn: deposits_mad_per_inh
+
+	column credits_mad_per_inh
+		dataType: double
+		formatString: #,0
+		lineageTag: 1dd56f33-e3e6-56da-ae22-ef5b0e2d9cdb
+		summarizeBy: none
+		sourceColumn: credits_mad_per_inh
+
+	column credit_to_deposit
+		dataType: double
+		formatString: 0.00
+		lineageTag: 40112a19-99d8-58ee-9557-9d57d9e4a54c
+		summarizeBy: none
+		sourceColumn: credit_to_deposit
+
+	column share_branches
+		dataType: double
+		lineageTag: 9c29e90b-c2c2-5d3d-9d43-3a01dff0d27f
+		summarizeBy: none
+		sourceColumn: share_branches
+
+	column share_deposits
+		dataType: double
+		lineageTag: d332af9c-7297-548e-924b-08df5e561d38
+		summarizeBy: none
+		sourceColumn: share_deposits
+
+	column share_credits
+		dataType: double
+		lineageTag: 66ab0f80-7609-5565-a36f-a80e6e06ae45
+		summarizeBy: none
+		sourceColumn: share_credits
+
+	column share_accounts_resident
+		dataType: double
+		lineageTag: 0604b021-7453-5bc0-acf2-8aa0ce15c373
+		summarizeBy: none
+		sourceColumn: share_accounts_resident
+
+	column share_population
+		dataType: double
+		lineageTag: 0741a3d2-2d43-5223-8787-6835169be203
+		summarizeBy: none
+		sourceColumn: share_population
+
+	column mre_share_accounts
+		dataType: double
+		lineageTag: 17c62213-9628-5b3d-aee8-e87916ae8c1a
+		summarizeBy: none
+		sourceColumn: mre_share_accounts
+
+	column nonresident_share_accounts
+		dataType: double
+		lineageTag: c2f6eb26-118b-54d2-9a31-cfb3ca207549
+		summarizeBy: none
+		sourceColumn: nonresident_share_accounts
+
+	column nonresident_share_amount
+		dataType: double
+		lineageTag: 77a452ab-5af7-5aba-be88-31d6b088f26f
+		summarizeBy: none
+		sourceColumn: nonresident_share_amount
+
+	column deposits_mmad
+		dataType: double
+		formatString: #,0
+		lineageTag: 620f4d29-40d0-5e2e-9def-185bb5f4055b
+		summarizeBy: sum
+		sourceColumn: deposits_mmad
+
+	column credits_mmad
+		dataType: double
+		formatString: #,0
+		lineageTag: 5a6fa42a-4c66-5e15-95c5-eddcbdf2a744
+		summarizeBy: sum
+		sourceColumn: credits_mmad
+
+	column resident_deposits_mmad
+		dataType: double
+		formatString: #,0
+		lineageTag: e1ccf666-3001-597d-b2be-4cdf352ea608
+		summarizeBy: sum
+		sourceColumn: resident_deposits_mmad
+
+	partition fact_province_year = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_province_year.parquet"))
+				in
+				    Source
+

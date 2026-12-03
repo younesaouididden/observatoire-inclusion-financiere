@@ -1,0 +1,5 @@
+expression DataFolder = "C:\Users\HP\ObsFin\observatoire-inclusion-financiere\dashboard\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: c7e20169-1146-5d6a-94bd-219703570dee
+
+	annotation PBI_ResultType = Text
+

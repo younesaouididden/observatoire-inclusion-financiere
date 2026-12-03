@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "43dc7a33426c95743a55",
+  "position": {
+    "x": 20,
+    "y": 672,
+    "z": 3000,
+    "width": 1240,
+    "height": 46,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "* Rupture 2024 : dénominateur RGPH 2024 ; les taux par âge de 2023 et 2024 ne sont pas comparables, seul 2025 est montré. Findex : régression logistique pondérée ; intervalles de confiance à 95 % (bootstrap) dans les info-bulles.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "8pt",
+                      "color": "#666666"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sources : Bank Al-Maghrib ; HCP, RGPH 2024 ; Banque mondiale, Global Findex 2025 ; data.gov.ma (ODbL) ; contours © contributeurs OpenStreetMap. Calculs de l'auteur. Indicateurs publiés sous ODbL.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "8pt",
+                      "color": "#9c9c9c"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+table _Mesures
+	lineageTag: 34dcb094-7086-5510-87ee-31967bf063a3
+
+	/// Guichets des banques conventionnelles, décembre de l'année sélectionnée (2025 par défaut ; BAM).
+	measure Guichets = VAR yr = IF(HASONEVALUE(dim_year[year]), VALUES(dim_year[year]), 2025) RETURN CALCULATE(SUM(fact_region_year[branches]), dim_year[year] = yr)
+		formatString: #,0
+		displayFolder: Territoire
+		lineageTag: 49c48eb3-5577-5f68-9f6e-a093ea8be334
+
+	/// Population légale RGPH 2024, toutes années (décision D2). Année sélectionnée, 2025 par défaut.
+	measure 'Guichets pour 10 000 hab.' = VAR yr = IF(HASONEVALUE(dim_year[year]), VALUES(dim_year[year]), 2025) RETURN CALCULATE(DIVIDE(SUM(fact_region_year[branches]), CALCULATE(SUM(fact_region_year[population]), NOT ISBLANK(fact_region_year[branches]))) * 10000, dim_year[year] = yr)
+		formatString: 0.00
+		displayFolder: Territoire
+		lineageTag: 537f3ca6-8b91-5171-acb5-2ba962d76ddf
+
+	/// Comptes chèques, courants, épargne et à terme des résidents (décisions D1 et D4). 2024 par défaut.
+	measure 'Comptes de résidents pour 1 000 hab.' = VAR yr = IF(HASONEVALUE(dim_year[year]), VALUES(dim_year[year]), 2024) RETURN CALCULATE(DIVIDE(SUM(fact_region_year[accounts_resident]), CALCULATE(SUM(fact_region_year[population]), NOT ISBLANK(fact_region_year[accounts_resident]))) * 1000, dim_year[year] = yr)
+		formatString: #,0
+		displayFolder: Territoire
+		lineageTag: a88013fe-34ce-55d2-a8db-bed4d7331539
+
+	/// Encours des comptes des résidents, décembre (BAM). 2024 par défaut.
+	measure 'Encours des résidents par habitant (MAD)' = VAR yr = IF(HASONEVALUE(dim_year[year]), VALUES(dim_year[year]), 2024) RETURN CALCULATE(DIVIDE(SUM(fact_region_year[resident_deposits_mmad]), CALCULATE(SUM(fact_region_year[population]), NOT ISBLANK(fact_region_year[resident_deposits_mmad]))) * 1000000, dim_year[year] = yr)
+		formatString: #,0
+		displayFolder: Territoire
+		lineageTag: 9aff69a3-c717-50f6-b49f-093afbe74be6
+
+	/// Crédits comptabilisés au guichet qui les accorde : localisation de l'activité, pas accès des ménages.
+	measure 'Crédits par habitant (MAD)' = VAR yr = IF(HASONEVALUE(dim_year[year]), VALUES(dim_year[year]), 2025) RETURN CALCULATE(DIVIDE(SUM(fact_region_year[credits_mmad]), CALCULATE(SUM(fact_region_year[population]), NOT ISBLANK(fact_region_year[credits_mmad]))) * 1000000, dim_year[year] = yr)
+		formatString: #,0
+		displayFolder: Territoire
+		lineageTag: 94b290b3-8536-56c4-87ca-13d031c820ab
+
+	measure 'Part de la population' = VAR yr = IF(HASONEVALUE(dim_year[year]), VALUES(dim_year[year]), 2025) RETURN CALCULATE(DIVIDE(SUM(fact_region_year[population]), CALCULATE(SUM(fact_region_year[population]), ALL(dim_region))), dim_year[year] = yr)
+		formatString: 0 %
+		displayFolder: Territoire
+		lineageTag: f2dfb00a-dcef-5ee7-a885-9fc42907cfc6
+
+	measure 'Part des guichets' = VAR yr = IF(HASONEVALUE(dim_year[year]), VALUES(dim_year[year]), 2025) RETURN CALCULATE(DIVIDE(SUM(fact_region_year[branches]), CALCULATE(SUM(fact_region_year[branches]), ALL(dim_region))), dim_year[year] = yr)
+		formatString: 0 %
+		displayFolder: Territoire
+		lineageTag: 51aff7ce-c18a-5151-b28b-68ba3593795f
+
+	measure 'Part des dépôts' = VAR yr = IF(HASONEVALUE(dim_year[year]), VALUES(dim_year[year]), 2025) RETURN CALCULATE(DIVIDE(SUM(fact_region_year[deposits_mmad]), CALCULATE(SUM(fact_region_year[deposits_mmad]), ALL(dim_region))), dim_year[year] = yr)
+		formatString: 0 %
+		displayFolder: Territoire
+		lineageTag: 8524297e-acda-50c2-bdc4-5a8a98b93aa6
+
+	measure 'Part des crédits' = VAR yr = IF(HASONEVALUE(dim_year[year]), VALUES(dim_year[year]), 2025) RETURN CALCULATE(DIVIDE(SUM(fact_region_year[credits_mmad]), CALCULATE(SUM(fact_region_year[credits_mmad]), ALL(dim_region))), dim_year[year] = yr)
+		formatString: 0 %
+		displayFolder: Territoire
+		lineageTag: 2e1925cf-2abc-5cc7-9a9d-b3cc2250fe61
+
+	measure 'Date des données : guichets' = LOOKUPVALUE(meta_data_dates[label], meta_data_dates[key], "branches")
+		displayFolder: Métadonnées
+		lineageTag: ac865bcb-616d-57a1-bf07-5d381ccb78fd
+
+	measure 'Date des données : comptes' = LOOKUPVALUE(meta_data_dates[label], meta_data_dates[key], "accounts")
+		displayFolder: Métadonnées
+		lineageTag: 3d4e68d1-7c98-5dd0-99c6-e30e625e78c4
+
+	measure 'Date des données : profil' = LOOKUPVALUE(meta_data_dates[label], meta_data_dates[key], "profile")
+		displayFolder: Métadonnées
+		lineageTag: 01633a5b-05cf-5d58-9083-86b727feaabf
+
+	measure 'Date des données : Findex' = LOOKUPVALUE(meta_data_dates[label], meta_data_dates[key], "findex")
+		displayFolder: Métadonnées
+		lineageTag: 0a5dd436-ecd3-5d8a-a2f5-96c62f894db0
+
+	/// MRE et autres non-résidents, comptes chèques, courants, épargne et à terme.
+	measure 'Part non résidente des comptes' = VAR yr = IF(HASONEVALUE(dim_year[year]), VALUES(dim_year[year]), 2024) RETURN CALCULATE(DIVIDE(SUM(fact_region_year[accounts_core_all_depositors]) - SUM(fact_region_year[accounts_resident]), SUM(fact_region_year[accounts_core_all_depositors])), dim_year[year] = yr)
+		formatString: 0 %
+		displayFolder: Territoire
+		lineageTag: f0d86f9e-4e9f-5499-a790-db0a22fa7efc
+
+	/// Adultes résidents titulaires d'un compte actif, 2025 (BAM).
+	measure 'KPI taux de détention' = CALCULATE(MAX(kpi_headlines[value]), kpi_headlines[key] = "holding_rate") / 100
+		formatString: 0 %
+		displayFolder: Indicateurs clés
+		lineageTag: 05ff310d-62e6-5d6c-8333-bda2f667981d
+
+	/// Hommes moins femmes, 2025 (BAM).
+	measure 'KPI écart de genre (points)' = CALCULATE(MAX(kpi_headlines[value]), kpi_headlines[key] = "gender_gap")
+		formatString: 0
+		displayFolder: Indicateurs clés
+		lineageTag: a0e9af94-4f26-5e1c-8f7b-9d84e38f8903
+
+	measure 'KPI ratio femmes/hommes' = CALCULATE(MAX(kpi_headlines[value]), kpi_headlines[key] = "female_to_male")
+		formatString: 0.00
+		displayFolder: Indicateurs clés
+		lineageTag: 2dc98bc7-ccbd-5c64-8c42-3db9635dc9bc
+
+	measure 'KPI femmes parmi les primo-bancarisés' = CALCULATE(MAX(kpi_headlines[value]), kpi_headlines[key] = "first_time_women") / 100
+		formatString: 0 %
+		displayFolder: Indicateurs clés
+		lineageTag: d54676a8-89eb-574e-adc6-c40b7fa3cde7
+
+	/// Décembre 2025, banques conventionnelles.
+	measure 'KPI guichets' = CALCULATE(MAX(kpi_headlines[value]), kpi_headlines[key] = "branches")
+		formatString: #,0
+		displayFolder: Indicateurs clés
+		lineageTag: f63815d9-043e-5695-9f2f-3ff291d6c586
+
+	measure 'KPI guichets fermés depuis 2019' = CALCULATE(MAX(kpi_headlines[value]), kpi_headlines[key] = "branches_change")
+		formatString: +#,0;-#,0;0
+		displayFolder: Indicateurs clés
+		lineageTag: 3c326cb4-5782-5c2d-bf12-04679a02bdd3
+
+	measure 'KPI provinces rurales sous-desservies' = CALCULATE(MAX(kpi_headlines[value]), kpi_headlines[key] = "rural_provinces")
+		formatString: 0
+		displayFolder: Indicateurs clés
+		lineageTag: be1fbb29-308c-5e79-babb-7d71b4f28ec6
+
+	measure 'KPI part de la population des provinces rurales' = CALCULATE(MAX(kpi_headlines[value]), kpi_headlines[key] = "rural_population_share") / 100
+		formatString: 0 %
+		displayFolder: Indicateurs clés
+		lineageTag: e0991e2a-7692-5047-9e53-949b6ed7e878
+
+	column Value
+		dataType: string
+		isHidden
+		lineageTag: 970b04cb-27a2-501a-88e2-ce9cbbeed322
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Value]
+
+	partition _Mesures = calculated
+		mode: import
+		source = ROW("Value", BLANK())
+

@@ -1,0 +1,43 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: fr-FR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["dim_province","dim_region","dim_year","fact_concentration","fact_findex_ame","fact_findex_gender_by_activity","fact_findex_groups","fact_findex_rates","fact_findex_reasons","fact_holding_rate_break","fact_lorenz_provinces","fact_national_year","fact_profile_age","fact_profile_age_long","fact_profile_sex_long","fact_profile_year","fact_province_branch_change","fact_province_year","fact_region_branch_change","fact_region_year","fact_typology_profile","kpi_headlines","meta_breaks","meta_data_dates","meta_sources","fact_findex_groups_long","fact_holding_rate_basis","DataFolder"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table _Mesures
+ref table dim_province
+ref table dim_region
+ref table dim_year
+ref table fact_concentration
+ref table fact_findex_ame
+ref table fact_findex_gender_by_activity
+ref table fact_findex_groups
+ref table fact_findex_rates
+ref table fact_findex_reasons
+ref table fact_holding_rate_break
+ref table fact_lorenz_provinces
+ref table fact_national_year
+ref table fact_profile_age
+ref table fact_profile_age_long
+ref table fact_profile_sex_long
+ref table fact_profile_year
+ref table fact_province_branch_change
+ref table fact_province_year
+ref table fact_region_branch_change
+ref table fact_region_year
+ref table fact_typology_profile
+ref table kpi_headlines
+ref table meta_breaks
+ref table meta_data_dates
+ref table meta_sources
+ref table fact_findex_groups_long
+ref table fact_holding_rate_basis
+
+ref cultureInfo fr-FR
+

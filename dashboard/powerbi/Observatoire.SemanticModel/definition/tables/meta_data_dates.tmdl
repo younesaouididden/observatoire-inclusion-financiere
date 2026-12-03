@@ -1,0 +1,35 @@
+table meta_data_dates
+	lineageTag: 8195208c-afbb-5efe-ac30-8faefd983092
+
+	column key
+		dataType: string
+		lineageTag: 3a975cef-c0e1-5fd1-a784-9a6b05d8cf5f
+		summarizeBy: none
+		sourceColumn: key
+
+	column label
+		dataType: string
+		lineageTag: ed688447-e688-54ce-b84c-691c161aba71
+		summarizeBy: none
+		sourceColumn: label
+
+	column last_date
+		dataType: dateTime
+		lineageTag: fb3343bf-cf4a-5031-aa6f-b8209bb37468
+		summarizeBy: none
+		sourceColumn: last_date
+
+	column source
+		dataType: string
+		lineageTag: 5e717bab-8164-5b1b-a5a9-9bba1e70cd2f
+		summarizeBy: none
+		sourceColumn: source
+
+	partition meta_data_dates = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "meta_data_dates.parquet"))
+				in
+				    Source
+

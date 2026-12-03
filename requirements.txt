@@ -1,0 +1,16 @@
+# Minimum versions. Versions actually tested: requirements-lock.txt (pip freeze of the reference machine).
+pandas>=2.2
+openpyxl>=3.1
+pyarrow>=15
+pdfplumber>=0.11
+duckdb>=1.0
+pytest>=8
+# Phase 3 analysis and notebook
+statsmodels>=0.14
+scikit-learn>=1.5
+matplotlib>=3.9
+nbformat>=5.10
+nbconvert>=7.16
+ipykernel>=6.29
+# Phase 4 PDF of the note (resultats/build_pdf.py, also needs Edge, Chrome or Chromium)
+markdown>=3.5

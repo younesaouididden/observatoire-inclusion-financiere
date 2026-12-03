@@ -1,0 +1,62 @@
+table dim_region
+	lineageTag: 5f208be0-2c2f-5016-b072-513776a112f0
+
+	column region_code
+		dataType: string
+		lineageTag: 061a945e-1187-593b-9f16-29ca0a6456f7
+		summarizeBy: none
+		sourceColumn: region_code
+
+	column region_name
+		dataType: string
+		lineageTag: 99be0ddd-8a04-535a-b11b-70e6ee1d224b
+		summarizeBy: none
+		sourceColumn: region_name
+		sortByColumn: region_sort
+
+	column iso_code
+		dataType: string
+		lineageTag: 188b0d1e-66a5-5619-b019-9c2627df74db
+		summarizeBy: none
+		sourceColumn: iso_code
+
+	column population
+		dataType: int64
+		formatString: #,0
+		lineageTag: 54638e13-36a1-5d9b-8ca2-16c5e0cfeea4
+		summarizeBy: sum
+		sourceColumn: population
+
+	column population_urban
+		dataType: int64
+		lineageTag: 409a26c0-9352-5047-9da8-75ff9c14bbcb
+		summarizeBy: sum
+		sourceColumn: population_urban
+
+	column population_rural
+		dataType: int64
+		lineageTag: 55bc328b-3bae-5aff-9c19-87d792a37138
+		summarizeBy: sum
+		sourceColumn: population_rural
+
+	column urban_share
+		dataType: double
+		formatString: 0.0 %
+		lineageTag: 7fd8ef4f-9b4c-58cb-8045-b897c0146e93
+		summarizeBy: none
+		sourceColumn: urban_share
+
+	column region_sort
+		dataType: int64
+		lineageTag: b791d176-6b70-53d5-97a5-978ab8a35179
+		summarizeBy: none
+		sourceColumn: region_sort
+
+	partition dim_region = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "dim_region.parquet"))
+				in
+				    Source
+

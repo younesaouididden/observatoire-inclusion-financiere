@@ -1,0 +1,41 @@
+table meta_sources
+	lineageTag: 6a014fa1-511e-57dc-a01a-09b1aec8d40f
+
+	column producer
+		dataType: string
+		lineageTag: 1cd54926-b7a0-55a6-a21b-ee86595187b2
+		summarizeBy: none
+		sourceColumn: producer
+
+	column dataset
+		dataType: string
+		lineageTag: 3804ef1f-6370-550b-9285-f8aecc6a6da0
+		summarizeBy: none
+		sourceColumn: dataset
+
+	column period
+		dataType: string
+		lineageTag: b53349dc-a3a3-5319-a5c1-8d85bc48cd31
+		summarizeBy: none
+		sourceColumn: period
+
+	column url
+		dataType: string
+		lineageTag: 12827c4a-81ca-556c-adf1-cb91e91ea4f2
+		summarizeBy: none
+		sourceColumn: url
+
+	column licence
+		dataType: string
+		lineageTag: 2b042050-2922-5a9a-bf4f-763a4efda9eb
+		summarizeBy: none
+		sourceColumn: licence
+
+	partition meta_sources = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "meta_sources.parquet"))
+				in
+				    Source
+

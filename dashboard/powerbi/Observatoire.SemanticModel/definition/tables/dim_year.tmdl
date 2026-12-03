@@ -1,0 +1,53 @@
+table dim_year
+	lineageTag: cd32fbd7-44fa-5d73-845e-1a415e6ba56f
+
+	column year
+		dataType: int64
+		lineageTag: 4f13c377-4c36-5aa7-8c41-ebcfd9e6615d
+		summarizeBy: none
+		sourceColumn: year
+
+	column has_branch_table
+		dataType: boolean
+		lineageTag: a2fc128e-8256-5464-bc72-691eb21598d5
+		summarizeBy: none
+		sourceColumn: has_branch_table
+
+	column has_account_table
+		dataType: boolean
+		lineageTag: 6ba2771d-7c3f-5376-b0de-33075fdc65c9
+		summarizeBy: none
+		sourceColumn: has_account_table
+
+	column has_national_profile
+		dataType: boolean
+		lineageTag: 491c1132-c38a-5e5a-b812-3bd342cc5558
+		summarizeBy: none
+		sourceColumn: has_national_profile
+
+	column break_note
+		dataType: string
+		lineageTag: 4476a549-2e5e-5aeb-9385-fe4271d30051
+		summarizeBy: none
+		sourceColumn: break_note
+
+	column has_break
+		dataType: boolean
+		lineageTag: 63eed91f-a1bf-5c0c-9332-1e59096343ea
+		summarizeBy: none
+		sourceColumn: has_break
+
+	column year_label
+		dataType: string
+		lineageTag: 403c83b6-a4c4-557c-97eb-0946760a5c5a
+		summarizeBy: none
+		sourceColumn: year_label
+
+	partition dim_year = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "dim_year.parquet"))
+				in
+				    Source
+

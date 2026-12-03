@@ -1,0 +1,79 @@
+table dim_province
+	lineageTag: d1a1beb9-0d1d-5e45-acf1-5b79dacb2533
+
+	column province_code
+		dataType: string
+		lineageTag: c46ce92d-7394-55f7-a74b-0f3a7f60c73d
+		summarizeBy: none
+		sourceColumn: province_code
+
+	column province_name
+		dataType: string
+		lineageTag: 1d136c91-89d5-5241-8e28-6275145e2ed6
+		summarizeBy: none
+		sourceColumn: province_name
+
+	column region_code
+		dataType: string
+		lineageTag: fb70c5b8-e33c-59ef-821d-0dfe01763196
+		summarizeBy: none
+		sourceColumn: region_code
+
+	column iso_code
+		dataType: string
+		lineageTag: 2b60244b-99d8-5f2e-9652-bc2e83e7bce0
+		summarizeBy: none
+		sourceColumn: iso_code
+
+	column population
+		dataType: int64
+		formatString: #,0
+		lineageTag: 73832037-1e15-5bcd-a814-65e3e3fcc960
+		summarizeBy: sum
+		sourceColumn: population
+
+	column population_urban
+		dataType: int64
+		lineageTag: 64f2e47b-4896-5885-a701-1c23e1d551f6
+		summarizeBy: sum
+		sourceColumn: population_urban
+
+	column population_rural
+		dataType: int64
+		lineageTag: 56093d45-2899-538f-94a1-f83ae6784e5e
+		summarizeBy: sum
+		sourceColumn: population_rural
+
+	column urban_share
+		dataType: double
+		formatString: 0.0 %
+		lineageTag: 3478b3e2-9162-5012-a112-a7ec2cd8073e
+		summarizeBy: none
+		sourceColumn: urban_share
+
+	column typology_group
+		dataType: int64
+		lineageTag: 3f91c6a7-0fe8-55d2-bc0b-c1b8fed3c00f
+		summarizeBy: none
+		sourceColumn: typology_group
+
+	column typology_label
+		dataType: string
+		lineageTag: 18b20e08-85fc-5a36-adbb-5b16fdb916b9
+		summarizeBy: none
+		sourceColumn: typology_label
+
+	column typology_supplementary
+		dataType: boolean
+		lineageTag: 3987787a-a15c-5cc1-b084-6f98bbb38f5e
+		summarizeBy: none
+		sourceColumn: typology_supplementary
+
+	partition dim_province = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "dim_province.parquet"))
+				in
+				    Source
+

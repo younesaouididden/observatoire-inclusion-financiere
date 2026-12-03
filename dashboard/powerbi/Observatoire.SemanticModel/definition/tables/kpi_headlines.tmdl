@@ -1,0 +1,47 @@
+table kpi_headlines
+	lineageTag: 7ec6bd65-d6b1-5476-be4a-178b7447e08d
+
+	column key
+		dataType: string
+		lineageTag: 9815bc72-28f4-544a-96d5-c83dec62c56e
+		summarizeBy: none
+		sourceColumn: key
+
+	column label
+		dataType: string
+		lineageTag: bb10092e-bde9-5093-9221-44db24cefe0e
+		summarizeBy: none
+		sourceColumn: label
+
+	column value
+		dataType: double
+		lineageTag: d492c32e-b861-59a2-b162-7e8973e97ea2
+		summarizeBy: none
+		sourceColumn: value
+
+	column unit
+		dataType: string
+		lineageTag: ddce0842-9988-5537-944f-889977d982c7
+		summarizeBy: none
+		sourceColumn: unit
+
+	column period
+		dataType: string
+		lineageTag: 2530462e-2b8c-5fb9-bd81-454310c6306f
+		summarizeBy: none
+		sourceColumn: period
+
+	column data_date_key
+		dataType: string
+		lineageTag: 2c8a09a4-44fe-5be8-a186-1a3d1d5c0a5c
+		summarizeBy: none
+		sourceColumn: data_date_key
+
+	partition kpi_headlines = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "kpi_headlines.parquet"))
+				in
+				    Source
+

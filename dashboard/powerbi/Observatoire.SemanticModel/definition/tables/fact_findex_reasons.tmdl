@@ -1,0 +1,41 @@
+table fact_findex_reasons
+	lineageTag: 831a8e82-d86e-5ded-adeb-e343e0ddb73d
+
+	column reason
+		dataType: string
+		lineageTag: 5b56b96d-d56f-550d-bd14-5f0699b1ff83
+		summarizeBy: none
+		sourceColumn: reason
+
+	column pct_all
+		dataType: double
+		lineageTag: ab509b59-eb0c-5b20-95ad-2d3b4e5a7a87
+		summarizeBy: none
+		sourceColumn: pct_all
+
+	column n
+		dataType: int64
+		lineageTag: 6b12a0a4-7ad4-568a-ae30-c2076c467cde
+		summarizeBy: sum
+		sourceColumn: n
+
+	column pct_women
+		dataType: double
+		lineageTag: 7c5e85fe-a9d6-5b33-bd13-4e2363761aea
+		summarizeBy: none
+		sourceColumn: pct_women
+
+	column pct_men
+		dataType: double
+		lineageTag: 73c70240-ff2b-531d-8031-02f1f2f16a8e
+		summarizeBy: none
+		sourceColumn: pct_men
+
+	partition fact_findex_reasons = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_findex_reasons.parquet"))
+				in
+				    Source
+

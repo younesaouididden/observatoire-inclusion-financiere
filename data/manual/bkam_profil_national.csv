@@ -1,0 +1,183 @@
+year,indicator,sex,age_group,value,unit,origin,edition,page,note
+2018,holding_rate,all,all,47,pct,chart_label,2020,2,
+2018,holding_rate,male,all,56,pct,chart_label,2020,2,
+2018,holding_rate,female,all,33,pct,chart_label,2020,2,
+2019,holding_rate,all,all,52,pct,pdf_text,2020,2,
+2019,holding_rate,male,all,62,pct,pdf_text,2020,2,
+2019,holding_rate,female,all,37,pct,pdf_text,2020,2,
+2020,holding_rate,all,all,53,pct,pdf_text,2020,2,
+2020,holding_rate,male,all,67,pct,pdf_text,2020,2,
+2020,holding_rate,female,all,40,pct,pdf_text,2020,2,
+2021,holding_rate,all,all,53,pct,pdf_text,2021,2,
+2021,holding_rate,male,all,66,pct,pdf_text,2021,2,
+2021,holding_rate,female,all,40,pct,pdf_text,2021,2,
+2022,holding_rate,all,all,53,pct,pdf_text,2022,2,
+2022,holding_rate,male,all,65,pct,pdf_text,2022,2,
+2022,holding_rate,female,all,41,pct,pdf_text,2022,2,
+2023,holding_rate,all,all,54,pct,pdf_text,2023,2,
+2023,holding_rate,male,all,67,pct,pdf_text,2023,2,
+2023,holding_rate,female,all,42,pct,pdf_text,2023,2,
+2024,holding_rate,all,all,58,pct,pdf_text,2024,2,Rupture : dénominateur RGPH 2024 (au lieu des projections HCP)
+2024,holding_rate,male,all,70,pct,pdf_text,2024,2,Rupture : dénominateur RGPH 2024 (au lieu des projections HCP)
+2024,holding_rate,female,all,46,pct,pdf_text,2024,2,Rupture : dénominateur RGPH 2024 (au lieu des projections HCP)
+2025,holding_rate,all,all,62,pct,pdf_text,2025,2,Rupture : dénominateur RGPH 2024 (au lieu des projections HCP)
+2025,holding_rate,male,all,73,pct,pdf_text,2025,2,Rupture : dénominateur RGPH 2024 (au lieu des projections HCP)
+2025,holding_rate,female,all,50,pct,pdf_text,2025,2,Rupture : dénominateur RGPH 2024 (au lieu des projections HCP)
+2020,resident_holders_active,all,all,14.14,million_persons,pdf_text,2020,2,
+2020,adult_population_15plus,all,all,26.6,million_persons,pdf_text,2020,2,Projections HCP
+2022,resident_holders_active,all,all,14.5,million_persons,pdf_text,2022,2,
+2022,adult_population_15plus,all,all,27.4,million_persons,pdf_text,2022,2,Projections HCP
+2023,resident_holders_active,all,all,15.0,million_persons,pdf_text,2023,2,
+2023,adult_population_15plus,all,all,27.8,million_persons,pdf_text,2023,2,Projections HCP
+2024,resident_holders_active,all,all,15.4,million_persons,pdf_text,2024,2,
+2024,adult_population_15plus,all,all,26.8,million_persons,pdf_text,2024,2,"RGPH 2024 (28,2 M selon les projections)"
+2024,adult_population_15plus_projection,all,all,28.2,million_persons,pdf_text,2024,2,"Projections HCP pour 2024, citées par BAM pour expliquer la rupture"
+2025,resident_holders_active,all,all,16.5,million_persons,pdf_text,2025,2,
+2020,holders_pp_moroccan_resident,all,all,14585670,persons,pdf_text,2020,1,
+2020,holders_pp_moroccan_abroad,all,all,1777448,persons,pdf_text,2020,1,
+2020,holders_pp_foreign_resident,all,all,135925,persons,pdf_text,2020,1,
+2020,holders_pp_foreign_nonresident,all,all,149462,persons,pdf_text,2020,1,
+2020,holders_pp_total,all,all,16648505,persons,pdf_text,2020,1,Somme des 4 catégories
+2021,holders_pp_moroccan_resident,all,all,14948652,persons,pdf_text,2021,1,
+2021,holders_pp_moroccan_abroad,all,all,1646475,persons,pdf_text,2021,1,
+2021,holders_pp_foreign_resident,all,all,142256,persons,pdf_text,2021,1,
+2021,holders_pp_foreign_nonresident,all,all,151265,persons,pdf_text,2021,1,
+2021,holders_pp_total,all,all,16888648,persons,pdf_text,2021,1,Somme des 4 catégories
+2022,holders_pp_moroccan_resident,all,all,14685973,persons,pdf_text,2022,1,
+2022,holders_pp_moroccan_abroad,all,all,1659256,persons,pdf_text,2022,1,
+2022,holders_pp_foreign_resident,all,all,93084,persons,pdf_text,2022,1,
+2022,holders_pp_foreign_nonresident,all,all,109758,persons,pdf_text,2022,1,
+2022,holders_pp_total,all,all,16548071,persons,pdf_text,2022,1,Somme des 4 catégories
+2023,holders_pp_moroccan_resident,all,all,15479627,persons,pdf_text,2023,1,
+2023,holders_pp_moroccan_abroad,all,all,1692389,persons,pdf_text,2023,1,
+2023,holders_pp_foreign_resident,all,all,117965,persons,pdf_text,2023,1,
+2023,holders_pp_foreign_nonresident,all,all,114082,persons,pdf_text,2023,1,
+2023,holders_pp_total,all,all,17404063,persons,pdf_text,2023,1,Somme des 4 catégories
+2024,holders_pp_moroccan_resident,all,all,16498693,persons,pdf_text,2024,1,
+2024,holders_pp_moroccan_abroad,all,all,1733673,persons,pdf_text,2024,1,
+2024,holders_pp_foreign_resident,all,all,149620,persons,pdf_text,2024,1,
+2024,holders_pp_foreign_nonresident,all,all,118719,persons,pdf_text,2024,1,
+2024,holders_pp_total,all,all,18500705,persons,pdf_text,2024,1,Somme des 4 catégories
+2025,holders_pp_moroccan_resident,all,all,17128996,persons,pdf_text,2025,1,
+2025,holders_pp_moroccan_abroad,all,all,1837842,persons,pdf_text,2025,1,
+2025,holders_pp_foreign_resident,all,all,164241,persons,pdf_text,2025,1,
+2025,holders_pp_foreign_nonresident,all,all,111476,persons,pdf_text,2025,1,
+2025,holders_pp_total,all,all,19242555,persons,pdf_text,2025,1,Somme des 4 catégories
+2020,women_share_holders_pp,all,all,37,pct,pdf_text,2020,1,
+2021,women_share_holders_pp,all,all,37.4,pct,pdf_text,2021,1,
+2022,women_share_holders_pp,all,all,38,pct,pdf_text,2022,1,
+2023,women_share_holders_pp,all,all,38,pct,pdf_text,2023,1,
+2024,women_share_holders_pp,all,all,39,pct,pdf_text,2024,1,
+2025,women_share_holders_pp,all,all,39,pct,pdf_text,2025,1,
+2019,first_time_holders,all,all,760310,persons,pdf_text,2020,2,
+2020,first_time_holders,all,all,543057,persons,pdf_text,2020,2,
+2021,first_time_holders,all,all,578617,persons,pdf_text,2021,2,
+2022,first_time_holders,all,all,645412,persons,pdf_text,2022,2,
+2023,first_time_holders,all,all,874947,persons,pdf_text,2023,2,
+2024,first_time_holders,all,all,883579,persons,pdf_text,2024,2,
+2025,first_time_holders,all,all,936158,persons,pdf_text,2025,2,
+2020,first_time_holders_women_share,all,all,44,pct,pdf_text,2020,2,
+2021,first_time_holders_women_share,all,all,45,pct,pdf_text,2021,2,
+2022,first_time_holders_women_share,all,all,43,pct,pdf_text,2022,2,
+2023,first_time_holders_women_share,all,all,45,pct,pdf_text,2023,2,
+2024,first_time_holders_women_share,all,all,45,pct,pdf_text,2024,2,
+2025,first_time_holders_women_share,all,all,49,pct,pdf_text,2025,2,
+2020,open_accounts,all,all,30.0,million_accounts,pdf_text,2020,1,« Près de 30 millions »
+2021,open_accounts,all,all,31.2,million_accounts,pdf_text,2021,1,
+2022,open_accounts,all,all,34.0,million_accounts,pdf_text,2022,1,
+2023,open_accounts,all,all,36.3,million_accounts,pdf_text,2023,1,
+2024,open_accounts,all,all,38.2,million_accounts,pdf_text,2024,1,
+2025,open_accounts,all,all,39.8,million_accounts,pdf_text,2025,1,
+2020,holders_pp_with_1_accounts,all,all,8014283,persons,pdf_text,2020,1,
+2020,holders_pp_with_2_accounts,all,all,4189533,persons,pdf_text,2020,1,
+2020,holders_pp_with_3_accounts,all,all,2717449,persons,pdf_text,2020,1,
+2020,holders_pp_with_4+_accounts,all,all,225804,persons,pdf_text,2020,1,
+2021,holders_pp_with_1_accounts,all,all,7798832,persons,pdf_text,2021,1,
+2021,holders_pp_with_2_accounts,all,all,4391311,persons,pdf_text,2021,1,
+2021,holders_pp_with_3_accounts,all,all,1950322,persons,pdf_text,2021,1,
+2021,holders_pp_with_4_accounts,all,all,884372,persons,pdf_text,2021,1,
+2021,holders_pp_with_5+_accounts,all,all,752724,persons,pdf_text,2021,1,
+2022,holders_pp_with_1_accounts,all,all,8150592,persons,pdf_text,2022,1,
+2022,holders_pp_with_2_accounts,all,all,4650248,persons,pdf_text,2022,1,
+2022,holders_pp_with_3_accounts,all,all,2041715,persons,pdf_text,2022,1,
+2022,holders_pp_with_4_accounts,all,all,920933,persons,pdf_text,2022,1,
+2022,holders_pp_with_5+_accounts,all,all,784447,persons,pdf_text,2022,1,
+2023,holders_pp_with_1_accounts,all,all,8400332,persons,pdf_text,2023,1,
+2023,holders_pp_with_2_accounts,all,all,4917008,persons,pdf_text,2023,1,
+2023,holders_pp_with_3_accounts,all,all,2197864,persons,pdf_text,2023,1,
+2023,holders_pp_with_4_accounts,all,all,1010276,persons,pdf_text,2023,1,
+2023,holders_pp_with_5+_accounts,all,all,878655,persons,pdf_text,2023,1,
+2024,holders_pp_with_1_accounts,all,all,8697208,persons,pdf_text,2024,1,
+2024,holders_pp_with_2_accounts,all,all,5306003,persons,pdf_text,2024,1,
+2024,holders_pp_with_3_accounts,all,all,2412607,persons,pdf_text,2024,1,
+2024,holders_pp_with_4+_accounts,all,all,2084394,persons,pdf_text,2024,1,
+2025,holders_pp_with_1_accounts,all,all,8857653,persons,pdf_text,2025,1,
+2025,holders_pp_with_2_accounts,all,all,5565173,persons,pdf_text,2025,1,
+2025,holders_pp_with_3_accounts,all,all,2577217,persons,pdf_text,2025,1,
+2025,holders_pp_with_4+_accounts,all,all,2252329,persons,pdf_text,2025,1,
+2023,holding_rate,male,15-20,8,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,female,15-20,7,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,male,20-25,49,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,female,20-25,34,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,male,25-30,70,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,female,25-30,43,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,male,30-35,74,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,female,30-35,42,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,male,35-40,80,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,female,35-40,44,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,male,40-45,80,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,female,40-45,46,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,male,45-50,77,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,female,45-50,47,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,male,50-55,75,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,female,50-55,49,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,male,55-60,74,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,female,55-60,50,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,male,60+,84,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2023,holding_rate,female,60+,56,pct,chart_label,2023,2,Étiquette lue sur le graphique
+2024,holding_rate,male,15-20,11,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,female,15-20,8,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,male,20-25,65,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,female,20-25,44,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,male,25-30,82,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,female,25-30,53,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,male,30-35,80,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,female,30-35,49,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,male,35-40,80,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,female,35-40,47,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,male,40-45,76,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,female,40-45,47,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,male,45-50,75,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,female,45-50,50,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,male,50-55,71,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,female,50-55,49,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,male,55-60,73,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,female,55-60,54,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,male,60+,77,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2024,holding_rate,female,60+,56,pct,chart_label,2024,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,male,15-20,14,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,female,15-20,12,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,male,20-25,70,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,female,20-25,49,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,male,25-30,85,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,female,25-30,56,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,male,30-35,82,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,female,30-35,51,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,male,35-40,83,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,female,35-40,50,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,male,40-45,79,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,female,40-45,49,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,male,45-50,79,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,female,45-50,53,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,male,50-55,75,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,female,50-55,53,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,male,55-60,77,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,female,55-60,57,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,male,60+,84,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2025,holding_rate,female,60+,62,pct,chart_label,2025,2,Étiquette lue sur le graphique ; rupture RGPH 2024
+2020,holding_rate,male,40-45,81,pct,pdf_text,2020,2,Seule valeur citée dans le texte (tranche maximale)
+2020,holding_rate,female,50-55,49,pct,pdf_text,2020,2,Seule valeur citée dans le texte (tranche maximale)
+2021,holding_rate,male,40-45,81.2,pct,pdf_text,2021,2,Seule valeur citée dans le texte (tranche maximale)
+2021,holding_rate,female,50-55,48.7,pct,pdf_text,2021,2,Seule valeur citée dans le texte (tranche maximale)
+2022,holding_rate,male,60+,81.2,pct,pdf_text,2022,2,Seule valeur citée dans le texte (tranche maximale)
+2022,holding_rate,female,60+,52.9,pct,pdf_text,2022,2,Seule valeur citée dans le texte (tranche maximale)
